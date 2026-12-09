@@ -1,4 +1,4 @@
-FROM node:20.10
+FROM node:22.16
 COPY . /app
 
 WORKDIR /app
