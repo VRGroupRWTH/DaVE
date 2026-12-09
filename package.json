@@ -12,9 +12,9 @@
     "private-server-prod": "node ./server/index.js --port 8080 --database database/ --website build/"
   },
   "dependencies": {
-    "@kitware/vtk.js": "^30.4.0",
+    "@kitware/vtk.js": "^38.2.16",
     "@popperjs/core": "^2.11.8",
-    "adm-zip": "^0.5.12",
+    "adm-zip": "^0.6.1",
     "bootstrap": "^5.3.3",
     "express": "^4.19.2",
     "fuzzysort": "^2.0.4",
@@ -28,6 +28,6 @@
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.0.4",
-    "vite": "^5.2.8"
+    "vite": "^8.4.2"
   }
 }
